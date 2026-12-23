@@ -1,0 +1,27 @@
+{
+  "name": "trastlaundry",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website of TRAST Laundry, Bali. Static pages in English, Russian and Indonesian.",
+  "homepage": "https://abubnovth.github.io/trastlaundry/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abubnovth/trastlaundry.git"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "media": "node scripts/build.mjs && node scripts/media.mjs && node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:browser": "node --test test/browser/*.test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6"
+  }
+}

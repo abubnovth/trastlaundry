@@ -1,0 +1,9 @@
+node_modules/
+_site/
+google-reviews*.json
+.env*
+*.pem
+*.key
+*_deploy
+*.log
+.DS_Store
